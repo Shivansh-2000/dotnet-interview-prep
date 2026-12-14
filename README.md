@@ -46,8 +46,8 @@ The TypeScript DSA solutions run with `npx tsx <file>.ts`.
 
 | # | Problem | Pattern | Approach | Time | Space |
 |---|---|---|---|---|---|
-| 217 | Contains Duplicate | Arrays and hashing | Set of seen values | O(n) | O(n) |
-| 219 | Contains Duplicate II | Arrays and hashing | Map of value to last index | O(n) | O(n) |
+| 217 | Contains Duplicate | Arrays and hashing | Sort and compare neighbours; then Set of seen values | O(n log n); O(n) | O(n) |
+| 219 | Contains Duplicate II | Arrays and hashing | Sliding window: a Set holding the last k values | O(n) | O(k) |
 | 242 | Valid Anagram | Arrays and hashing | Sort and compare; then one-pass letter count in a Map | O(n log n); O(n) | O(n) |
 
 Problems I needed the solution for get solved again from a blank file two days later.

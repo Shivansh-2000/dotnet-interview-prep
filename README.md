@@ -46,6 +46,7 @@ The TypeScript DSA solutions run with `npx tsx dsa/<file>.ts`.
 
 | # | Problem | Pattern | Approach | Time | Space |
 |---|---|---|---|---|---|
+| [1](dsa/0001-two-sum.ts) | Two Sum | Arrays and hashing | Two nested loops; then one-pass Map of value to index | O(n²); O(n) | O(1); O(n) |
 | [217](dsa/0217-contains-duplicate.ts) | Contains Duplicate | Arrays and hashing | Sort and compare neighbours; then Set of seen values | O(n log n); O(n) | O(n) |
 | [219](dsa/0219-contains-duplicate-ii.ts) | Contains Duplicate II | Arrays and hashing | Sliding window: a Set holding the last k values | O(n) | O(k) |
 | [242](dsa/0242-valid-anagram.ts) | Valid Anagram | Arrays and hashing | Sort and compare; then one-pass letter count in a Map | O(n log n); O(n) | O(n) |
